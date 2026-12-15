@@ -1,7 +1,7 @@
 AXIS - Another Xtreme Industry Set
 =================================
 OpenTTD industry and cargo replacement by Emperor Jake and contributors.
-Repository revision 6755
+Repository revision 6757
 
 Choose Extreme Classic, Steel City or Tropical Paradise in the AXIS
 NewGRF parameters before starting a game. Each uses all 64 cargo slots.
@@ -15,6 +15,10 @@ Credits and licence
 Code and concept by Emperor Jake. Based on work by andythenorth, FooBar,
 planetmaker, Terkhen, Yexo and other contributors. Graphics include work
 by the original artists, Emperor Jake and GarryG.
+
+Industry previews in the manual also use sprites from OpenGFX2 Classic 0.9
+by the OpenGFX2 contributors, licensed under GPL version 2.
+https://github.com/OpenTTD/OpenGFX2/tree/0.9
 
 Copyright (C) andythenorth, Emperor Jake and other contributors.
 Licensed under GPL version 2. See license.txt for the full licence.
