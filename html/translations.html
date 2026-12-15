@@ -1,159 +1,87 @@
-
-
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<html lang="en">
 <head>
-    <title >AXIS Industry Replacement Set</title>
-    <meta http-equiv="Content-Type" content="text/html;" />
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link type="text/css" href="static/css/bootstrap.min.css" rel="stylesheet">
-    <link type="text/css" href="static/css/bootstrap-theme.min.css" rel="stylesheet">
-    <link type="text/css" href="static/css/style.css" rel="stylesheet">
-    <link href="static/css/font-awesome.min.css" rel="stylesheet">
-
-    <script type="text/javascript" src="static/js/jquery-1.9.1.min.js"></script>
-
-    <script type="text/javascript" src="static/js/jquery.metadata.js"></script>
-    <script type="text/javascript" src="static/js/jquery.tablesorter.min.js"></script>
-    <script type="text/javascript" src="static/js/jquery.tablesorter.widgets.min.js"></script>
-    <script type="text/javascript" src="static/js/bootstrap.min.js"></script>
-
-    <script type="text/javascript">
-        $(document).ready(function(){
-            $('.tablesorter').tablesorter({
-                textExtraction: function(node){
-                            var cell_value = $(node).text();
-                            var sort_value = $(node).data('value');
-                    return (sort_value != undefined) ? sort_value : cell_value;
-                 },
-            })
-        })
-    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090f16">
+    <title>Translations | AXIS · Another Xtreme Industry Set</title>
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="static/css/style.css?v=9999b5f74760">
 </head>
-
-<body>
-    <div class="navbar navbar-inverse"
-         style="border-bottom:1px solid #000; border-radius:0; margin-bottom:0;">
-        <div class="container">
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#AXIS-navbar-collapse-1" aria-expanded="false">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand" href="get_started.html">AXIS</a>
-            </div>
-
-            <div class="collapse navbar-collapse" id="AXIS-navbar-collapse-1">
-                <ul class="nav navbar-nav">
-                    <li class="">
-                    </li>
-                    <li class="">
-                        <a href="economies.html">Economies</a>
-                    </li>
-                    <li class="">
-                        <a href="cargos.html">Cargos</a>
-                    </li>
-                    <li class="">
-                        <a href="industries.html">Industries</a>
-                    </li>
-                    <li class="">
-                        <a href="code_reference.html">Code Reference</a>
-                    </li>
-                    <li class="">
-                        <a href="changelog.html">Changelog</a>
-                    </li>
-                </ul>
-                <ul class="nav navbar-nav navbar-right">
-                    <li class="active">
-                        <a href="translations.html"><i class="fa fa-globe icon-white"></i> Help Translate AXIS</a>
-                    </li>
-                    <li>
-                        <a href="http://www.tt-forums.net/viewtopic.php?t=41607"><i class="fa fa-comments icon-white"></i> Discuss at TT-Forums.net</a>
-                    </li>
-                </ul>
-            </div>
+<body id="top">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="masthead">
+        <img class="factory-scene" src="static/img/axis-industry.webp" alt="">
+        <a class="wordmark" href="get_started.html" aria-label="AXIS manual home">
+            <img src="static/img/axis-neon.png" alt="AXIS" width="628" height="210">
+            <span>Another Xtreme Industry Set</span>
+        </a>
+    </header>
+    <nav aria-label="Manual">
+        <div class="container axis-nav">
+                <a href="get_started.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/>
+                    </svg>
+                    Get started
+                </a>
+                <a href="economies.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/>
+                    </svg>
+                    Economies
+                </a>
+                <a href="cargos.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5V13"/>
+                    </svg>
+                    Cargos
+                </a>
+                <a href="industries.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M2 21V4h4l1 9 7-5v5l8-5v13zM6 17h2m3 0h2m3 0h2"/>
+                    </svg>
+                    Industries
+                </a>
+                <a href="code_reference.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/>
+                    </svg>
+                    Code reference
+                </a>
+                <a href="changelog.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5v6h6M3 11a9 9 0 1 1 2 7M12 7v5l4 2"/>
+                    </svg>
+                    Changelog
+                </a>
+                <a href="translations.html" aria-current="page">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M2 12h20M12 2c-6 6-6 14 0 20 6-6 6-14 0-20"/>
+                    </svg>
+                    Translations
+                </a>
         </div>
-    </div>
-    <div class="hero-unit subhead">
-        <div class="container text-center">
-            <h1 style="font-size:48px; padding-top:30px;">AXIS Industry Replacement Set</h1>
-            <p class="lead">New Industries and Cargos for OpenTTD</p>
-            <br />
-            <br />
-            <script language="JavaScript">
-            function random_img(num_images){
-                var images=new Array(
-                    
-                    'stockyard','sulphuric_acid_plant','alumina_refinery','aluminium_plant','ammonia_plant','appliance_factory','arable_farm','assembly_plant','bakery','basic_oxygen_furnace','bauxite_mine','biorefinery','blast_furnace','body_plant','brewery','brick_works','bulk_terminal','food_processor','carbon_black_plant','cement_plant','chemical_plant','chlor_alkali_plant','chromite_mine','civil_explosives_facility','clay_pit','cleaning_products_factory','fischer_tropsch_plant','coal_mine','coke_oven','component_factory','builders_yard','copper_concentrator','copper_refinery','ranch','cryo_plant','dairy','dairy_farm','diamond_mine','cider_mill','dredging_site','edible_oil_refinery','electric_arc_furnace','electrical_works','engine_plant','supply_yard','farm_supply_yard','ferrochrome_smelter','fertiliser_plant','fish_farm','fishing_grounds','fishing_harbour','flour_mill','forest','iron_works','fruit_packing_plant','fruit_plantation','furniture_factory','general_store','glass_works','food_market','hardware_store','herding_coop','iron_ore_mine','lime_kiln','limestone_mine','liquids_terminal','machine_shop','manganese_mine','meat_packing_plant','metal_workshop','farm','plastics_plant','ethylene_cracker','nitrate_mine','oil_refinery','oil_wells','orchard_piggery','paint_factory','paper_mill','peatlands','petrol_pump','phosphate_mine','phosphoric_acid_plant','polyethylene_plant','port','potash_mine','printing_plant','pyrite_mine','pyrite_smelter','quarry','recycling_depot','recycling_plant','rubber_plantation','salt_evaporator','salt_mine','junk_yard','seaweed_farm','sheep_farm','sheet_and_pipe_mill','trading_post','slag_grinding_plant','smithy_forge','soda_ash_mine','solvay_plant','coffee_estate','integrated_steel_mill','sugar_refinery','polypropylene_plant','tar_sands_mine','textile_mill','lumber_yard','tinplate_works','tyre_plant','vehicle_distributor','vineyard','wharf','wire_and_section_mill'
-                );
-
-                for(i = 0; i < num_images; i++){
-                    var random_image = images.splice(Math.floor(Math.random()*images.length), 1);
-                    document.write('<a href="industries.html#' + random_image + '"><img style="margin-top:-30px; margin-bottom:0;" width="20%" src="static/img/industries/'+ random_image +'.png"></a>')
-                }
-            }
-            random_img(5)
-            </script>
-        </div>
-    </div>
-    
-        
-    
-    <div class="container AXIS-larger-font">
+    </nav>
+    <main class="container translations" id="content">
         <div>
-    <div class="page-header">
-        <div class="alert alert-danger">
-            <strong>This page is outdated. Translations cannot be updated currently (December 2020).</strong>
-        </div>
-        <h1>Help Translate AXIS</h1>
-        <p>AXIS has already been translated into multiple languages, and more translations are always welcome.</p>
-        <p>AXIS translations use the <a href="https://translator.openttdcoop.org">Web Translator</a> from #openttdcoop.</p>
-    </div>
-
-    <div id="status">
-        <h2>Current Translation Status</h2>
-        <p>See which languages AXIS has been translated into, and how complete each translation is.</p>
-        <a class="btn btn-info" href="https://translator.openttdcoop.org/project/AXIS">Translation Status Report</a>
-    </div>
-    <br />
-    <hr />
-
-    <div id="translating">
-        <h2>Get Started with Translating</h2>
-        <h3>1. Get a Web Translator account.</h3>
-        <p>If you don't already have a Web Translator account, you'll need to apply for one.</p>
-        <p><a class="btn btn-info" href="https://translator.openttdcoop.org">Apply to be a Translator</a></p>
-        <br />
-
-        <h3>2. Translate Strings</h3>
-        <p>Change or update AXIS strings to appropriate translations for the language.</p>
-        <p><a class="btn btn-primary btn-large" href="https://translator.openttdcoop.org/project/AXIS">Translate AXIS</a></p>
-        <br />
-        <h3>3. Have Cake</h3>
-        <p>The translations will be featured in the next release of AXIS.  There's no timetable for releases, it might be days or it might be months, but it <strong>will</strong> be released eventually.</p>
-        <p>Thanks :)</p>
-        <br />
-    </div>
-
+    <h1>Translate AXIS</h1>
+    <p class="lead">The language files in the <a href="https://github.com/EmperorJake/AXIS">AXIS repository</a> supply the text players see in OpenTTD.</p>
+    <ol>
+        <li>Compare your language’s file in <a href="https://github.com/EmperorJake/AXIS/tree/master/src/lang"><code>src/lang</code></a> with <a href="https://github.com/EmperorJake/AXIS/blob/master/src/lang/english.lng"><code>english.lng</code></a>. Check cargo names, industry names and parameter descriptions for changes.</li>
+        <li>Edit the text after each string identifier. Keep identifiers, formatting codes, placeholders and language directives intact.</li>
+        <li><a href="code_reference.html#compiling">Build AXIS</a> and check the compiler output for translation warnings. Test the changed strings in OpenTTD with your language selected.</li>
+        <li>Submit a pull request to AXIS with your changes to the source language file. The build replaces files in <code>generated/lang</code> each time it renders the translations.</li>
+    </ol>
 </div>
-    </div>
-    <div style="margin-top:30px; text-align:center; color:#999; padding:5px; background-color:#eee; border-top:solid 1px #ddd; box-shadow: inset 0px 1px 1px #ddd">
-        AXIS, with thanks to all who helped
-    </div>
+    </main>
+    <footer>
+        <div class="container">
+            AXIS · Another Xtreme Industry Set
+            <a href="https://github.com/EmperorJake/AXIS">Source code</a>
+            <a href="../license.txt">GPL v2</a>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
