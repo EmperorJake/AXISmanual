@@ -1,7 +1,7 @@
 AXIS - Another Xtreme Industry Set
 =================================
 OpenTTD industry and cargo replacement by Emperor Jake and contributors.
-Repository revision 6758
+Repository revision 6762
 
 Choose Extreme Classic, Steel City or Tropical Paradise in the AXIS
 NewGRF parameters before starting a game. Each uses all 64 cargo slots.
